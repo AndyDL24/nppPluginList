@@ -492,9 +492,9 @@
 		{
 			"folder-name": "DualScrollbars",
 			"display-name": "Dual Scrollbars",
-			"version": "1.0.0",
-			"id": "811b53ca903ef1ee2b483df663bd755c524b03ed8f2f78eadd8d845c3933c956",
-			"repository": "https://github.com/SaiyajinK/Dual-Scrollbars-for-Notepad-Plus-Plus/releases/download/1.0.0/Dual-Scrollbars-v1.0.0-x64.zip",
+			"version": "1.1.0",
+			"id": "ab9b84be04646b91e3c9482646a61795215e163d41b71faf0a352e195de1c074",
+			"repository": "https://github.com/SaiyajinK/Dual-Scrollbars-for-Notepad-Plus-Plus/releases/download/1.1.0/Dual-Scrollbars-v1.1.0-x64.zip",
 			"description": "A simple Notepad++ plugin that adds a second vertical scrollbar with mirrored line numbers and markers.",
 			"author": "SaiyajinK",
 			"homepage": "https://github.com/SaiyajinK/Dual-Scrollbars-for-Notepad-Plus-Plus"
@@ -696,9 +696,9 @@
 		{
 			"folder-name": "GraphBuilderLaz",
 			"display-name": "Graph Builder",
-			"version": "1.3.7",
-			"id": "54b62040c4b562180adfb4a67033be8502f6bf6a86ad5ba1e9173a0a9ae8d058",
-			"repository": "https://github.com/pisarev/graphbuilder-npp/releases/download/v1.3.7/GraphBuilder-npp-1.3.7-win64.zip",
+			"version": "1.3.9",
+			"id": "d293c56c81a5fff46a6984eeb2a538ac1139de2158452b21a0f807ce491a538d",
+			"repository": "https://github.com/pisarev/graphbuilder-npp/releases/download/v1.3.9/GraphBuilder-npp-1.3.9-win64.zip",
 			"description": "[Requires the WebView2 runtime, which ships with Windows 11 and arrives with Edge on Windows 10]\r\nA docked panel that plots the formula under your mouse: roots, intersections, extrema, a report, and a formula fitted to pasted data.",
 			"author": "Yuriy Pisarev",
 			"homepage": "https://github.com/pisarev/graphbuilder-npp"
@@ -919,9 +919,9 @@
 		{
 			"folder-name": "LLMAssistant",
 			"display-name": "LLM Assistant",
-			"version": "1.0",
-			"id": "d13e692bb8da61ee4168df1065d7abb30dc58977c71a665710f1fee25ac6fe32",
-			"repository": "https://github.com/Gvo87/NotepadPlusPlus-LLM-Plugin/releases/download/v1.0/LLMAssistant_v1.0_x64.zip",
+			"version": "1.2",
+			"id": "5a27334a6da5baa7b6cc40585ddc3a514cc5fbf901d636c67864b2a6faf20e28",
+			"repository": "https://github.com/Gvo87/NotepadPlusPlus-LLM-Plugin/releases/download/v1.2/LLMAssistant_v1.2_x64.zip",
 			"description": "AI-powered text processing (enhance, translate, summarize, grammar, code) via the OpenAI API, directly inside Notepad++.",
 			"author": "Gvo87",
 			"homepage": "https://github.com/Gvo87/NotepadPlusPlus-LLM-Plugin"
@@ -935,6 +935,17 @@
 			"description": "Navigate between your last edit/view points. Useful for code/text edit and view, especially for many and large text files\r\n1. Automatically record the cursor position and modified points\r\n2. You can jump to any position that your cursor has visited.\r\n3. Can use shortcuts (Ctrl+- for previous position and Ctrl+Shift+- for next position) to jump forward and back in code\r\n4. Can jump to any modified points (Ctrl+Alt+Z) back and forward (Ctrl+Alt+Y)\r\n5. History positions are automatically adjusted when text is modified.\r\n6. Can record positions data when application exit and it will be loaded in next run.\r\n7. Can navigate only in current file",
 			"author": "Austin Young",
 			"homepage": "https://sourceforge.net/projects/locationnav/"
+		},
+		{
+			"folder-name": "LogRAM.Npp",
+			"display-name": "LogRAM",
+			"version": "1.3.4",
+			"npp-compatible-versions": "[8.9.8.1,]",
+			"id": "063db05c86864b3ce8912c7263aeea714165150ec5730f2de340deffbfaeed97",
+			"repository": "https://github.com/HBZHSN/LogRAM/releases/download/npp-1.3.4/LogRAM.Npp-1.3.4-x64-plugin-admin.zip",
+			"description": "Read-only large-log viewer with an in-memory SIMD/multicore search engine. Automatically opens .log files in a two-pane source/results workspace without loading the full log into the NPP editor. Supports UTF-8/GBK, regex and include/exclude queries, live append, line navigation and result export. Includes the .NET 8 runtime; use x64 for multi-GB logs.",
+			"author": "HBZHSN",
+			"homepage": "https://github.com/HBZHSN/LogRAM"
 		},
 		{
 			"folder-name": "LuaScript",
@@ -988,6 +999,17 @@
 			"description": "View Markdown/CommonMark compliant text files rendered on-the-fly directly in Notepad++ in a docked panel.\r\nExport the rendered result as HTML or PDF and configure the file extensions to be rendered.",
 			"author": "nea",
 			"homepage": "https://nea.github.io/MarkdownViewerPlusPlus/"
+		},
+		{
+			"folder-name": "MarkLens",
+			"display-name": "MarkLens",
+			"version": "0.1.2",
+			"npp-compatible-versions": "[8.3.1,]",
+			"id": "b18ad384cdb551bf4ead20c1724b263b594c20e5d4600f2f815e8a6ddc8b48b9",
+			"repository": "https://github.com/maarten-grassmid/marklens/releases/download/v0.1.2/MarkLens-0.1.2-x64.zip",
+			"description": "Fast Markdown preview with table of contents, jump-to-source highlighting and two-way scroll sync.",
+			"author": "Maarten Grassmid",
+			"homepage": "https://github.com/maarten-grassmid/marklens"
 		},
 		{
 			"folder-name": "MenuIcons",
@@ -1351,6 +1373,17 @@
 			"homepage": "https://sourceforge.net/projects/nppjumplist/"
 		},
 		{
+			"folder-name": "NppLdapFormatter",
+			"display-name": "LDAP Formatter",
+			"version": "1.0.0",
+			"npp-compatible-versions": "[8.9.8.1,]",
+			"id": "59aba8486e18f646b9edfe91aa2a902be77466b00077cfb330ab38c2b68cbc27",
+			"repository": "https://github.com/ignaciojulio/npp-ldap-formatter/releases/download/v1.0.0/NppLdapFormatter_x64.zip",
+			"description": "Validate and format LDAP filters as readable multiline expressions or compact single-line expressions. Preserves the original text on errors and supports atomic undo.",
+			"author": "Ignacio Javier Julio Posada",
+			"homepage": "https://github.com/ignaciojulio/npp-ldap-formatter"
+		},
+		{
 			"folder-name": "NppMarkdownNext",
 			"display-name": "NppMarkdownNext",
 			"version": "1.0.0",
@@ -1380,6 +1413,16 @@
 			"description": "Allows the same document to be edited in real time on two different computers. Only needs a network connection between the two.",
 			"author": "Harrybharry",
 			"homepage": "https://sourceforge.net/projects/npp-plugins/files/NppDocShare/"
+		},
+		{
+			"folder-name": "NppNodeJS",
+			"display-name": "NppNodeJS",
+			"version": "1.0.1.0",
+			"id": "606ca3ab2e81b45f1e8f552b3b6919baeb1d416796afc2fad5d72d8bec2cc2bf",
+			"repository": "https://github.com/seantw/NppNodeJS/releases/download/v1.0.1/NppNodeJS-v1.0.1-x64.zip",
+			"description": "Lets you create custom script menus and run Node.js scripts from Notepad++.",
+			"author": "Sean Lin",
+			"homepage": "https://github.com/seantw/NppNodeJS"
 		},
 		{
 			"folder-name": "NppOpenAI",
@@ -1511,9 +1554,9 @@
 		{
 			"folder-name": "NppVim",
 			"display-name": "NppVim",
-			"version": "1.14.0.0",
-			"id": "b15fdad1ac67982c1c7a7b26c5cc86d3384e7c715a611957666679fb9ec92b36",
-			"repository": "https://github.com/h-jangra/NppVim/releases/download/1.14.0.0/NppVim-1.14.0.0-x64.zip",
+			"version": "1.14.4.0",
+			"id": "26843546fb8a8bdfeb48d69ee7779b6ab3846685343182539206f60ae7b6ab26",
+			"repository": "https://github.com/h-jangra/NppVim/releases/download/1.14.4.0/NppVim-1.14.4.0-x64.zip",
 			"description": "A Notepad++ plugin that adds Vim-style editing and key bindings.",
 			"author": "h-jangra",
 			"homepage": "https://github.com/h-jangra/NppVim"
@@ -1978,10 +2021,10 @@
 		{
 			"folder-name": "StayAwake_NPP",
 			"display-name": "StayAwake",
-			"version": "1.2.0.1",
-			"id": "dec88cbaeaf262fd0a68f81b9e160604a7593df601f448d36a204fdfce709cff",
-			"repository": "https://github.com/shriprem/StayAwake_NPP_Plugin/releases/download/v1.2.0.1/StayAwake_NPP_x64.zip",
-			"description": "StayAwake enables you to maintain an Active status on Microsoft Teams by simulating key presses of unused or low side-effect buttons at specified intervals. StayAwake also prevents screen saver activation, screen blanking, and Windows session lockouts.",
+			"version": "1.5.0.0",
+			"id": "d4b18ca30514bc6b2bfa193a48ef112f1b0bb7b92eda8cdc6b93304c3e2dc98a",
+			"repository": "https://github.com/shriprem/StayAwake_NPP_Plugin/releases/download/v1.5.0.0/StayAwake_NPP_x64.zip",
+			"description": "StayAwake enables you to maintain an Active status on Microsoft Teams by organically simulating random inputs of invisible mouse moves and no/low side-effect keys at random intervals within a specified range of seconds. StayAwake also prevents screen saver activation, screen blanking, and Windows session lockouts.",
 			"author": "Shridhar Kumar",
 			"homepage": "https://github.com/shriprem/StayAwake_NPP_Plugin"
 		},
@@ -2205,6 +2248,38 @@
     		"description": "Translate selected text in place, or into a CSV column.",
     		"author": "AndyD Andrea",
     		"homepage": "https://github.com/AndyDL24/PluginTranslateNPP"
+		},
+		{
+		  "folder-name": "folderpad++",
+		  "display-name": "folderpad++",
+		  "version": "1.2.0",
+		  "npp-compatible-versions": "[8.9,]",
+		  "id": "af009682425c3b5bdf05a83f03ef216b98281fa4426070f85bd37b1575b9d71e",
+		  "repository": "https://github.com/jks-liu/folderpad-plus-plus/releases/download/releases/v1.2.0/folderpad%2B%2B-1.2.0-x64.zip",
+		  "description": "Organize open documents into folder tabs without scanning directories. Supports English and Chinese.",
+		  "author": "LIU Jinchen",
+		  "homepage": "https://github.com/jks-liu/folderpad-plus-plus"
+		},
+		{
+			"folder-name": "SqlColumnHighlighter",
+			"display-name": "SQL Column Highlighter",
+			"version": "1.0.0.0",
+			"id": "073a5995ca1a89757f5a2db083f9be57e33baee605c74134ef8e36643d71174b",
+			"repository": "https://github.com/zhgao/npp-sql-column-highlighter/releases/download/v1.0.0/SqlColumnHighlighter-v1.0.0-x64.zip",
+			"description": "Click a column name in a SQL INSERT statement to highlight its value(s); double-click a value to highlight its column. All rows are highlighted for multi-row INSERTs.",
+			"author": "zhgao",
+			"homepage": "https://github.com/zhgao/npp-sql-column-highlighter"
+    },
+    {
+		  "folder-name": "NppMultiSearch",
+		  "display-name": "Multi-Search",
+		  "version": "0.1.0.0",
+		  "npp-compatible-versions": "[8.9,]",
+		  "id": "2dc5c95a96df8ad928f182ecc1c659f47e1ce26db93136ce92fad61d560c9286",
+		  "repository": "https://github.com/NachoMarengo/NppMultiSearch/releases/download/v0.1.0/NppMultiSearch_v0.1.0.0_x64.zip",
+		  "description": "Search several words that match on the same line (must / must not / any of) in the current document or a folder, with results panel and per-value counts.",
+		  "author": "NachoMarengo",
+		  "homepage": "https://github.com/NachoMarengo/NppMultiSearch"
 		}
 	]
 }
