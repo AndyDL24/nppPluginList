@@ -140,6 +140,17 @@
 			"homepage": "https://github.com/superolmo/BigFiles"
 		},
 		{
+			"folder-name": "NppBlankLines",
+			"display-name": "Blank Lines",
+			"version": "1.0.0",
+			"npp-compatible-versions": "[8.9.6.4,]",
+			"id": "6968d47681c9a440692d4cddf4268e0a74b7f6ad0a22ff315741cf498e86b2b0",
+			"repository": "https://github.com/tedparkes/NppBlankLines/releases/download/v1.0.0/NppBlankLines.x86.zip",
+			"description": "This simple plugin opens new tabs with 30 blank lines by default. I've never liked starting with just one line, so I always end up holding down Enter to give myself some room. This plugin does that for me. You can change the line count in Settings.",
+			"author": "tedparkes",
+			"homepage": "https://github.com/tedparkes/NppBlankLines"
+		},
+		{
 			"folder-name": "BookmarksDook",
 			"display-name": "Bookmarks@Dook",
 			"version": "4.1.2",
@@ -989,10 +1000,10 @@
 		{
 			"folder-name": "LogRAM.Npp",
 			"display-name": "LogRAM",
-			"version": "1.5.0",
+			"version": "1.6.3",
 			"npp-compatible-versions": "[8.9.8.1,]",
-			"id": "017a3c6d6cb9c678a7c526ee4d5e63aa6404d1ca197b48b6d28a4f9676f810c8",
-			"repository": "https://github.com/HBZHSN/LogRAM/releases/download/npp-1.5.0/LogRAM.Npp-1.5.0-x86-plugin-admin.zip",
+			"id": "8dc5c7e3e71892e6372d2d01a79088096a30de981b404798e195d75dd86051d6",
+			"repository": "https://github.com/HBZHSN/LogRAM/releases/download/1.6.3/LogRAM.Npp-1.6.3-x86-plugin-admin.zip",
 			"description": "Read-only large-log viewer with an in-memory SIMD/multicore search engine. Automatically opens .log files in a two-pane source/results workspace without loading the full log into the NPP editor. Supports local and SSH remote Linux logs, UTF-8/GBK, regex and include/exclude queries, line pinning, secondary in-results find (Ctrl+F), live append, line navigation and result export. Includes the .NET 8 runtime; use x64 for multi-GB logs.",
 			"author": "HBZHSN",
 			"homepage": "https://github.com/HBZHSN/LogRAM"
@@ -1327,6 +1338,16 @@
 			"homepage": "https://sourceforge.net/projects/npp-plugins/files/NppAutoIndent/"
 		},
 		{
+			"folder-name": "NppAStyle",
+			"display-name": "NppAStyle",
+			"version": "1.1.0",
+			"id": "faeadc1514caf9e17dd6ddbefa5deb4cc00af76a45d4b08323981f8df46b706a",
+			"repository": "https://github.com/andreasreichart/NppAStyle/releases/download/v1.1.0/NppAStyle-v1.1.0-Win32.zip",
+			"description": "Formats C, C++, C++/CLI, Objective-C, C#, and Java source code using Artistic Style 3.6.29.\r\nMaintained fork of the original NppAStyle plugin.",
+			"author": "Andreas Reichart (original: YWX)",
+			"homepage": "https://github.com/andreasreichart/NppAStyle"
+		},
+		{
 			"folder-name": "NppCalc",
 			"display-name": "NppCalc",
 			"version": "1.5",
@@ -1515,9 +1536,9 @@
 		{
 			"folder-name": "NppOmniMark",
 			"display-name": "NppOmniMark",
-			"version": "1.0.0",
-			"id": "1b2e967f8877047c6ce84b32c751802f662d7db650428c0ec647ae62d88a6fdb",
-			"repository": "https://github.com/Sacha1083/NppOmniMark/releases/download/v1.0.0/NppOmniMark-v1.0.0-x86.zip",
+			"version": "1.0.1",
+			"id": "b43b945166d3152c806c7ee59923522e267c2988b3d0abb2fe95e22632686677",
+			"repository": "https://github.com/Sacha1083/NppOmniMark/releases/download/v1.0.1/NppOmniMark-v1.0.1-x86.zip",
 			"description": "High-performance, 100% offline-first native docking Markdown, LaTeX (KaTeX), and Mermaid preview engine powered by Microsoft Edge WebView2.",
 			"author": "Carlos (@Sacha1083)",
 			"homepage": "https://github.com/Sacha1083/NppOmniMark"
@@ -2108,6 +2129,17 @@
 			"description": "StayAwake enables you to maintain an Active status on Microsoft Teams by organically simulating random inputs of invisible mouse moves and no/low side-effect keys at random intervals within a specified range of seconds. StayAwake also prevents screen saver activation, screen blanking, and Windows session lockouts.",
 			"author": "Shridhar Kumar",
 			"homepage": "https://github.com/shriprem/StayAwake_NPP_Plugin"
+		},
+		{
+			"folder-name": "StrikeLines",
+			"display-name": "StrikeLines",
+			"version": "2.0.0",
+			"npp-compatible-versions": "[8.3,]",
+			"id": "f5b06a32511429533ba1fcded30c2b1406142e3dea3b8a6d768ee96fbafa6325",
+			"repository": "https://github.com/dariusoh/StrikeLines/releases/download/v2.0.0/StrikeLines-2.0.0-x86.zip",
+			"description": "A clickable column left of the text strikes a line through (red line, grey text); click again to clear it. With several lines selected (a block, Ctrl pieces or an Alt column) one click toggles them all; the Toggle Strike command does the same from the keyboard. Strikes are kept per file, follow their lines as you edit, and come back after a restart. For to-do lists, checklists and notes.",
+			"author": "dariusoh",
+			"homepage": "https://github.com/dariusoh/StrikeLines"
 		},
 		{
 			"folder-name": "SurroundSelection",
